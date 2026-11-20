@@ -32,11 +32,13 @@ I spent three years executing equities on a trading desk. Now I do quantitative 
 - **[Auguria](https://romequinco.github.io/work/auguria/)**: Market analysis in Spanish. 1,071 commits in five months.
 - **[Briefly](https://romequinco.github.io/work/briefly/)**: A two-voice podcast on your stocks. 232/232 figures traced to a source.
 - **[STATOR](https://romequinco.github.io/work/stator/)**: Liquidity engine for illiquid stocks. 0 of 2,938 orders out of limits.
-- **[10-K agent](https://romequinco.github.io/work/tenk-agent/)**: Answers questions from SEC filings. 8/10 blind questions right.
+- **[Telegram task agent](https://romequinco.github.io/work/telegram-task-agent/)**: Turns team chat into a task list. Used by the team every day.
 - **[Market regimes](https://romequinco.github.io/work/market-regimes/)**: 12 detectors, 60 years of data. 16/17 crises caught.
+- **[10-K agent](https://romequinco.github.io/work/tenk-agent/)**: Answers questions from SEC filings. 8/10 blind questions right.
+- **[RL for execution](https://romequinco.github.io/work/rl-execution/)**: An agent that learns to spread an order like a TWAP. 27/27 orders completed.
 - **[Document systems for companies](https://romequinco.github.io/work/doc-systems/)**: Ordered archives and an AI assistant for 5 companies. In use.
 
-All 31 projects, each with figures and a write-up, are on **[romequinco.github.io](https://romequinco.github.io)**.
+All 40 projects, each with figures and a write-up, are on **[romequinco.github.io](https://romequinco.github.io)**.
 
 **Stack**
 
@@ -54,6 +56,6 @@ All 31 projects, each with figures and a write-up, are on **[romequinco.github.i
 <details>
 <summary>En español</summary>
 
-Analista cuantitativo de mercados financieros. Tres años ejecutando renta variable en una mesa; ahora hago investigación y herramientas de IA para los mercados. Fundador de Triarii Consulting y alumno del máster MIAX (Instituto BME). Todo mi trabajo, con figuras y explicación: **[romequinco.github.io/es](https://romequinco.github.io/es/)**
+Analista cuantitativo de mercados financieros. Tres años ejecutando renta variable en una mesa; ahora hago investigación y herramientas de IA para los mercados. Fundador de Triarii Consulting y alumno del máster MIAX (Instituto BME). Los 40 proyectos, con figuras y explicación: **[romequinco.github.io/es](https://romequinco.github.io/es/)**
 
 </details>
