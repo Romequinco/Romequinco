@@ -15,9 +15,9 @@ I spent three years executing equities on a trading desk. Now I do quantitative 
       <sub>Market analysis in Spanish · in production</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://romequinco.github.io/work/briefly/"><img src="https://romequinco.github.io/img/readme/briefly.webp" alt="Briefly app"></a><br>
-      <b><a href="https://romequinco.github.io/work/briefly/">Briefly</a></b><br>
-      <sub>A two-voice podcast on your stocks · demo on request</sub>
+      <a href="https://romequinco.github.io/work/script-assistant/"><img src="https://romequinco.github.io/img/readme/script-assistant.webp" alt="Script assistant app"></a><br>
+      <b><a href="https://romequinco.github.io/work/script-assistant/">Script assistant</a></b><br>
+      <sub>Automates a YouTube creator's video prep · delivered, in use</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://romequinco.github.io/work/stator/"><img src="https://romequinco.github.io/img/readme/stator.webp?v=3" alt="STATOR dashboard"></a><br>
@@ -30,6 +30,7 @@ I spent three years executing equities on a trading desk. Now I do quantitative 
 **Selected work**
 
 - **[Auguria](https://romequinco.github.io/work/auguria/)**: Market analysis in Spanish. 1,071 commits in five months.
+- **[Script assistant](https://romequinco.github.io/work/script-assistant/)**: Automates the repetitive work before each video. €0.38 per 10-minute script, 9.1/10 from critics.
 - **[Briefly](https://romequinco.github.io/work/briefly/)**: A two-voice podcast on your stocks. 232/232 figures traced to a source.
 - **[STATOR](https://romequinco.github.io/work/stator/)**: Liquidity engine for illiquid stocks. 0 of 2,938 orders out of limits.
 - **[Telegram task agent](https://romequinco.github.io/work/telegram-task-agent/)**: Turns team chat into a task list. Used by the team every day.
@@ -38,7 +39,7 @@ I spent three years executing equities on a trading desk. Now I do quantitative 
 - **[RL for execution](https://romequinco.github.io/work/rl-execution/)**: An agent that learns to spread an order like a TWAP. 27/27 orders completed.
 - **[Document systems for companies](https://romequinco.github.io/work/doc-systems/)**: Ordered archives and an AI assistant for 5 companies. In use.
 
-All 40 projects, each with figures and a write-up, are on **[romequinco.github.io](https://romequinco.github.io)**.
+All 41 projects, each with figures and a write-up, are on **[romequinco.github.io](https://romequinco.github.io)**.
 
 **Stack**
 
@@ -56,6 +57,6 @@ All 40 projects, each with figures and a write-up, are on **[romequinco.github.i
 <details>
 <summary>En español</summary>
 
-Analista cuantitativo de mercados financieros. Tres años ejecutando renta variable en una mesa; ahora hago investigación y herramientas de IA para los mercados. Fundador de Triarii Consulting y alumno del máster MIAX (Instituto BME). Los 40 proyectos, con figuras y explicación: **[romequinco.github.io/es](https://romequinco.github.io/es/)**
+Analista cuantitativo de mercados financieros. Tres años ejecutando renta variable en una mesa; ahora hago investigación y herramientas de IA para los mercados. Fundador de Triarii Consulting y alumno del máster MIAX (Instituto BME). Los 41 proyectos, con figuras y explicación: **[romequinco.github.io/es](https://romequinco.github.io/es/)**
 
 </details>
