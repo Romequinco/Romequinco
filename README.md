@@ -36,10 +36,11 @@ I spent three years executing equities on a trading desk. Now I do quantitative 
 - **[Telegram task agent](https://romequinco.github.io/work/telegram-task-agent/)**: Turns team chat into a task list. Used by the team every day.
 - **[Market regimes](https://romequinco.github.io/work/market-regimes/)**: 12 detectors, 60 years of data. 16/17 crises caught.
 - **[10-K agent](https://romequinco.github.io/work/tenk-agent/)**: Answers questions from SEC filings. 8/10 blind questions right.
+- **[Fund KIDs on AWS](https://romequinco.github.io/work/fund-kid-pipeline/)**: Reads 68 fund documents with Bedrock and serves them from AWS, all in Terraform. 170/170 fields right.
 - **[RL for execution](https://romequinco.github.io/work/rl-execution/)**: An agent that learns to spread an order like a TWAP. 27/27 orders completed.
 - **[Document systems for companies](https://romequinco.github.io/work/doc-systems/)**: Ordered archives and an AI assistant for 5 companies. In use.
 
-All 41 projects, each with figures and a write-up, are on **[romequinco.github.io](https://romequinco.github.io)**.
+All 42 projects, each with figures and a write-up, are on **[romequinco.github.io](https://romequinco.github.io)**.
 
 **Stack**
 
@@ -53,10 +54,12 @@ All 41 projects, each with figures and a write-up, are on **[romequinco.github.i
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
 <details>
 <summary>En español</summary>
 
-Analista cuantitativo de mercados financieros. Tres años ejecutando renta variable en una mesa; ahora hago investigación y herramientas de IA para los mercados. Fundador de Triarii Consulting y alumno del máster MIAX (Instituto BME). Los 41 proyectos, con figuras y explicación: **[romequinco.github.io/es](https://romequinco.github.io/es/)**
+Analista cuantitativo de mercados financieros. Tres años ejecutando renta variable en una mesa; ahora hago investigación y herramientas de IA para los mercados. Fundador de Triarii Consulting y alumno del máster MIAX (Instituto BME). Los 42 proyectos, con figuras y explicación: **[romequinco.github.io/es](https://romequinco.github.io/es/)**
 
 </details>
