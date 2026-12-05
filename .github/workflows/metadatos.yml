@@ -1,0 +1,40 @@
+name: Metadatos de repos (una vez)
+
+on:
+  push:
+    paths: ['.github/workflows/metadatos.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aplicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aplicar descripción, web y topics
+        env:
+          GH_TOKEN: ${{ secrets.METADATA_TOKEN }}
+        run: |
+          R=Romequinco
+          : > estado.txt
+          paso() { local n="$1"; shift; if "$@" >/dev/null 2>err.txt; then echo "OK    $n" >> estado.txt; else echo "FALLO $n: $(head -c 200 err.txt)" >> estado.txt; fi; }
+          paso "fraud-detection-banking descripcion" gh api -X PATCH repos/$R/fraud-detection-banking -f description="Fraud scoring for 170,884 bank transactions (0.17% fraud). AUPRC 0.822 on test (0.866 in CV) vs 0.567 baseline. MIAX master's, team of 3."
+          paso "llm-agents-lab descripcion" gh api -X PATCH repos/$R/llm-agents-lab -f description="Prototype (2026), forerunner of Auguria: four Claude agents wrote a seven-page IBEX 35 report each trading day and sent it as an email newsletter."
+          paso "AUGURIA descripcion+web" gh api -X PATCH repos/$R/AUGURIA -f description="Análisis de mercados en español: dashboards, screener de factores, 4 agentes de IA y briefing diario de cierre. Next.js + Supabase + FastAPI." -f homepage="https://auguria.es"
+          paso "AUGURIA topics" gh api -X PUT repos/$R/AUGURIA/topics -f 'names[]=nextjs' -f 'names[]=supabase' -f 'names[]=fastapi' -f 'names[]=llm-agents' -f 'names[]=finbert' -f 'names[]=fintech'
+          paso "equity-market-maker topics" gh api -X PUT repos/$R/equity-market-maker/topics -f 'names[]=market-making' -f 'names[]=interactive-brokers' -f 'names[]=algorithmic-trading' -f 'names[]=risk-management' -f 'names[]=audit-log' -f 'names[]=python'
+          paso "polymarket-research descripcion" gh api -X PATCH repos/$R/polymarket-research -f description="Quant study of Polymarket's Bitcoin up/down markets: no momentum edge in BTC candles, tested with anti-look-ahead checks."
+          paso "MIAX_ASESOR descripcion+web" gh api -X PATCH repos/$R/MIAX_ASESOR -f description="RAG con 3 agentes que debaten sobre el temario del Máster MIAX (ChromaDB)." -f homepage="https://romequinco.github.io/work/miax-asesor/"
+          paso "ALBUJON_DOCUMENTACION descripcion" gh api -X PATCH repos/$R/ALBUJON_DOCUMENTACION -f description="Sistema de organización y documentación de Albujón Energy (privado)."
+          paso "kobo-ai-reader descripcion" gh api -X PATCH repos/$R/kobo-ai-reader -f description="Kobo + KOReader with free AI: a Cloudflare Worker routes requests across four free LLM plans and serves an OPDS library from R2."
+          paso "kobo-ai-reader topics" gh api -X PUT repos/$R/kobo-ai-reader/topics -f 'names[]=cloudflare-workers' -f 'names[]=koreader' -f 'names[]=kobo' -f 'names[]=opds' -f 'names[]=llm' -f 'names[]=typescript'
+          cat estado.txt
+      - name: Guardar estado y borrar este workflow
+        run: |
+          mv estado.txt .github/metadatos_estado.txt
+          git rm -q .github/workflows/metadatos.yml
+          git add .github/metadatos_estado.txt
+          git -c user.name=Romen -c user.email=romequinco@gmail.com commit -qm "Metadatos aplicados; se retira el workflow de un solo uso"
+          git push
