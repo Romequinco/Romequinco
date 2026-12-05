@@ -33,7 +33,7 @@ I spent three years executing equities on a trading desk. Now I do quantitative 
 - **[Script assistant](https://romequinco.github.io/work/script-assistant/)**: Automates the repetitive work before each video. €0.38 per 10-minute script, 9.1/10 from critics.
 - **[Briefly](https://romequinco.github.io/work/briefly/)**: A two-voice podcast on your stocks. 232/232 figures traced to a source.
 - **[STATOR](https://romequinco.github.io/work/stator/)**: Liquidity engine for illiquid stocks. 0 of 2,938 orders out of limits.
-- **[Telegram task agent](https://romequinco.github.io/work/telegram-task-agent/)**: Turns team chat into a task list. Used by the team every day.
+- **[Lapicero](https://romequinco.github.io/work/telegram-task-agent/)**: An AI agent that runs the tasks and documents of the companies we manage from a team chat (Telegram now, WhatsApp ready). Files documents by company, type and period in Cloudflare R2 and hands them back on request, transcribes voice notes and sends daily summaries. Python, FastAPI, PostgreSQL and Claude. In development · private repo.
 - **[Kobo AI reader](https://romequinco.github.io/work/kobo-ai-reader/)**: An e-reader that explains what you read, with free AI. €0 on AI across 4 free LLM plans.
 - **[Market regimes](https://romequinco.github.io/work/market-regimes/)**: 12 detectors, 60 years of data. 16/17 crises caught.
 - **[10-K agent](https://romequinco.github.io/work/tenk-agent/)**: Answers questions from SEC filings. 8/10 blind questions right.
